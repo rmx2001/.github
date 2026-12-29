@@ -1,11 +1,12 @@
-<div align="center">
+# Realme 6 (`RMX2001`)
 
-<img src="https://raw.githubusercontent.com/rmx2001/hakios-rmx2001/main/docs/dualcore-logo.png" alt="rmx2001" width="96" />
-
-# rmx2001
-
-Low-level OS & kernel projects for **Realme 6 (`RMX2001` / `MT6785T`)**.
-
-**[hakios-rmx2001](https://github.com/rmx2001/hakios-rmx2001)** — iOS 16.5 (XNU) + DualCore boot manager
-
-</div>
+| Spec | Detail |
+|---|---|
+| **SoC** | MediaTek Helio G90T (`MT6785T`, 12 nm) |
+| **CPU** | 2× Cortex-A76 @ 2.05 GHz + 6× Cortex-A55 @ 2.0 GHz |
+| **GPU** | ARM Mali-G76 MC4 |
+| **Display** | 6.5″ IPS LCD, `1080×2400`, 90 Hz |
+| **RAM / Storage** | LPDDR4X / UFS 2.1 |
+| **Battery** | 4300 mAh (`MT6359` PMIC) |
+| **Modem / Wireless** | `MOLY.LR13` (`MD1` / `eccci`), `MT6631` Wi-Fi & BT |
+| **USB** | USB Type-C (`SSUSB` / `MTU3`) |
